@@ -16,7 +16,6 @@ app.listen(PORT, () => {
 })
 
 // Connect back end with database
-
 const uri = "mongodb+srv://manthiramoorthyk17:1234567890@cluster0.jv4qdo0.mongodb.net/SRM?retryWrites=true&w=majority&appName=Cluster0";
 
 mongoose.connect(uri)
