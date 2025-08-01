@@ -16,6 +16,9 @@ app.listen(PORT, () => {
 })
 
 // Connect back end with database
-mongoose.connect("mongodb://0.0.0.0:27017/SRM_DEMO")
+
+const uri = "mongodb+srv://manthiramoorthyk17:1234567890@cluster0.jv4qdo0.mongodb.net/SRM?retryWrites=true&w=majority&appName=Cluster0";
+
+mongoose.connect(uri)
     .then(() => console.log("Mongo db connected"))
     .catch((err) => console.error(err))
